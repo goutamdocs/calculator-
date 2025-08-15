@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+
+
+
+<!-- <style>
+  
+  /******************************CSS FOR BASIC CALCULATOR **********************************/
+  
+  .project{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    margin-top: 120px;
+  }
+  
+  
+  
+  #calculator{
+    border: 2px solid black;
+    border-radius: 5%;
+    padding: 10px;
+    background-color: #003366;
+    background-image: linear-gradient(315deg, #003366 0%, #242124 74%);
+  }
+  
+  #calculator form input{
+    border: 0;
+    outline: 0;
+    height: 50px;
+    width: 50px;
+    border-radius: 15%;
+    margin: 7px;
+    box-shadow: -4px -4px 15px rgba(255, 255, 255, 0.1), 5px 5px 15px rgba(0, 0, 0, 0.2) ;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  #calculator form input.equal{
+    width: 120px;
+  }
+  
+  #insert {
+  display: flex;
+  justify-content: flex-end;
+}
+
+#insert input {
+  text-align: right;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  flex: 1;
+  font-size: 40px;
+  padding: 10px;
+}
+  
+  
+  form input.equal{
+    width: 180px;
+    border-radius: 17px  !important;
+  }
+  
+  </style> -->
+  
+  
+
+  
+  
+    <style>
+    
+  /************************** MY WRITEN CSS FOR SCIENTIFIC CALCULATOR******************************/
+  
+/*   
+  body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: floralwhite;
+  }
+  
+  .container {
+    height:55vh;
+    width: 59%;
+    padding: 10px;
+    border: 1px solid palegreen;
+    border-radius: 12px;
+    background: lightgreen;
+  background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%,
+                                      rgba(253, 29, 29, 1) 50%,
+                                      rgba(252, 176, 69, 1) 100%);
+    box-shadow: inset 10px 10px 2px #cbced1,
+                inset -10px -10px 2px #ffffff;  
+  }
+   
+.display #screen{
+  width: 96%;
+  height: 60px;
+  padding-right: .5rem;
+  outline: none;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-align: right;
+  font-size: 36px;
+  background: #1a1a1a;
+  box-shadow: inset 6px 6px 12px rgba(0, 0, 0, 0.9),
+              inset -6px -6px 12px rgba(255, 255, 255, 0.15);
+  background: #22c1c3;
+  box-shadow: inset 8px 8px 8px rgba(100, 100, 100, 0.7),
+              inset -8px -8px 8px rgba(100, 100, 100, 0.7);
+  
+}  
+
+.buttons{
+  width: 100%;
+  margin-right: 1.9rem;
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  transition: all 0.2 ease;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.buttons,AC:hover{
+  
+}
+
+.btn:hover {
+transform: translateY(-3px);
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+transform: translateY(1px);
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+.buttons .row button{
+  width: 80px;
+  height: 32px;
+  font-size: 20px;
+  outline: none;
+  border: none;
+  border-radius: 11%;
+  margin: 5px;
+  box-shadow:  2px 2px 5px darkcyan,
+               -3px -3px  5px darkseagreen;
+  
+}
+
+ */  
+  
+    
+    
+    
+  
+  /****************** MY OTHER WRITTEN CSS FOR SCIENTIFIC  CALCULATOR *****************************/ 
+  
+  body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5; 
+  height: 100vh;
+}
+
+.container {
+  height: 60vh;
+  width: 59%;
+  padding: 10px;
+  /* border: 2px solid black; */
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.4),
+              -8px -8px 16px rgba(255, 255, 255, 1);
+}
+
+.display #screen {
+  width: 96%;
+  height: 60px;
+  padding-right: .5rem;
+  outline: none;
+  color: #333;
+  border:   0.1px solid white;
+  border-radius: 8px;
+  text-align: right;
+  font-size: 36px;
+  background: #ffffff;
+  /* box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.3),
+              inset -4px -4px 8px rgba(255, 255, 255, 1.5); */
+  box-shadow: inset 6px 6px 12px rgba(0, 0, 0, 0.3),
+              inset -6px -6px 12px rgba(255, 255, 255, 1.5);
+}
+
+.buttons {
+  width: 100%;
+  margin-right: 1.9rem;
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.buttons .row button {
+  width: 80px;
+  height: 32px;
+  font-size: 20px;
+  outline: none;
+  border: none;
+  border-radius: 11%;
+  margin: 5px;
+  background: #ffffff;
+  box-shadow:  4px 4px 8px rgba(0, 0, 0, 0.3),
+               -4px -4px 8px rgba(255, 255, 255, 1.5);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect - lift up */
+.buttons .row button:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.15),
+              -6px -6px 12px rgba(255, 255, 255, 1);
+}
+
+/* Active effect - press down */
+.buttons .row button:active {
+  transform: translateY(1px);
+  box-shadow: inset 3px 3px 6px rgba(0, 0, 0, 0.15),
+              inset -3px -3px 6px rgba(255, 255, 255, 0.9);
+}
+  
+
+  </style>
+  
+  
+  
+
+<body>
+  
+  
+  <!-------------------------------- scientific calculator? --------------------------- -->
+  <div class="container">
+    
+    <div class="display">
+      <input id="screen" type="text" placeholder="00">
+    </div>
+    
+    <div class="buttons">
+      <div class="row">
+          <button class="btn" style="background-color: lightgreen;">AC</button>
+          <button class="btn" style="color: darkgreen;">X!</button>
+          <button class="btn">(</button>
+          <button class="btn">)</button>
+          <button class="btn" style="color: red;">%</button>
+          <button class="btn" style="background: #00daff;">DEL</button>
+      </div>
+      <div class="row">
+          <button class="btn" style="color: darkgreen;">sin</button>
+          <button class="btn" style="color: darkgreen;">pi</button>
+          <button class="btn" >7</button>
+          <button class="btn" >8</button>
+          <button class="btn" >9</button>
+          <button class="btn" style="color: red;">/</button>
+      </div>
+      <div class="row">
+          <button class="btn" style="color: darkgreen;">cos</button>
+          <button class="btn" style="color: darkgreen;">log</button>
+          <button class="btn" >4</button>
+          <button class="btn" >5</button>
+          <button class="btn" >6</button>
+          <button class="btn" style="color: red;">*</button>
+      </div>
+      <div class="row">
+          <button class="btn" style="color: darkgreen;">tan</button>
+          <button class="btn" style="color: darkgreen;">root</button>
+          <button class="btn" >1</button>
+          <button class="btn" >2</button>
+          <button class="btn" >3</button>
+          <button class="btn" style="color: red;">-</button> 
+      </div>
+      <div class="row">
+          <button class="btn" style="color: darkgreen;">e</button>
+          <button class="btn" style="color: darkgreen;">x^y</button>
+          <button class="btn" >0</button>
+          <button class="btn" style="color: red;">.</button>
+          <button class="btn" style="background-color: dodgerblue;">=</button>
+          <button class="btn" style="color: red;">+</button>
+      </div>
+    </div>
+    
+  </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<!-- -------------------------------------  BASIC CALCULATOR  -------------------------------->
+  <!-- 
+  <div class="project">
+  <div id="calculator">
+  <form>
+    <div id="insert">
+      <input type="text" name="display" id="input-field" placeholder="0">
+    </div>
+    
+    <div id="first-raw">
+      <input type="button" value="AC">
+      <input type="button" value="DEL">
+      <input type="button" value=".">
+      <input type="button" value="/">
+      <input type="button" value="Back">
+      
+    </div>
+    
+    <div id="second-raw ">
+      <input type="button" value="7">
+      <input type="button" value="8">
+      <input type="button" value="9">
+      <input type="button" value="*">
+    </div>
+    
+    <div id="third-raw">
+      <input type="button" value="4">
+      <input type="button" value="5">
+      <input type="button" value="6">
+      <input type="button" value="-">
+    </div>
+    
+    <div id="fourth-raw  ">
+      <input type="button" value="1">
+      <input type="button" value="2">
+      <input type="button" value="3">
+      <input type="button" value="+">
+    </div>
+    
+    <div id="fifth-raw">
+      <input type="button" value="00">
+      <input type="button" value="0">
+      <input type="button" value="=" id="equal" class="equal">
+    </div>
+    
+    
+    
+    
+    
+    
+    
+  </form>
+  </div>
+  </div> -->
+  
+</body>
+<script src="dom.js">dom.js</script>
+
+</html>
